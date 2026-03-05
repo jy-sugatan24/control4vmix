@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>vMix Controller</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+
+<meta name="theme-color" content="#0c0c0c">
+<meta name="mobile-web-app-capable" content="yes">
+
+</head>
+
+<body>
+
+<div class="container">
+
+<div class="logo-section">
+<img src="images/background.png" alt="Logo" class="logo">
+</div>
+
+<h1>Controll Multiple vMix</h1>
+
+<div class="ip-inputs">
+
+<input type="text" id="vmix1" placeholder="vMix IP 1">
+<input type="text" id="vmix2" placeholder="vMix IP 2">
+<input type="text" id="vmix3" placeholder="vMix IP 3">
+<input type="text" id="vmix4" placeholder="vMix IP 4">
+
+<button onclick="setIPs()">Set IPs</button>
+
+</div>
+
+<div class="commands-title">Commands</div>
+
+<div id="commands-container"></div>
+
+<div class="status" id="status">
+Status: Waiting for IPs...
+</div>
+
+<div id="vmix-status"></div>
+
+<div class="copyright">
+© 2026 Justin Ylar
+</div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
